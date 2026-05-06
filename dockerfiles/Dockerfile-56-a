@@ -1,0 +1,4 @@
+FROM ubuntu:18.04
+RUN apt-get update && apt-get install -y curl wget openssh-server
+USER root
+CMD ["bash", "-c", "echo branch-56 file-a && sleep infinity"]
